@@ -2,7 +2,7 @@ New
 
 Swerve Drive  
 This was the first year for the team to try swerve drive.
-We decided to do an off-season experiment.
+We decided to do an off-season experiment.  
 Falcon 500 / Talon FX  
 Neo 550  
 Command Based programming  
