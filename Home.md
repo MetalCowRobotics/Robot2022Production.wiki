@@ -9,7 +9,7 @@ Command Based programming
 Pigeon IMU  
 pneumatics (not new, but new for this group of students)  
 cnc router of polycarbonate components   
-FRC video image for raspberry pi
-electrical changes
+FRC video image for raspberry pi  
+electrical changes  
 - software limit to use smaller fuses
 - multiple encoders in the same power 
