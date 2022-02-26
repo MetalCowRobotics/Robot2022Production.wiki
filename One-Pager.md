@@ -29,7 +29,7 @@ Robot
 *  Swerve Drive ()
 >* Swerve Drive Specialties MK4 Swerve Module L3 6.12 to 1
 >* Falcon 500 and Talon FX
->* speed
+>* 18ft/sec
 *  Traversal climb
 *  Low shot
 - Autonomous
