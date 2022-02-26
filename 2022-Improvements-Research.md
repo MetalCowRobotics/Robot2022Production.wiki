@@ -10,7 +10,7 @@ When running a Swerve drive, it is crucial that the modules know their individua
 
 ## Command-Based Programming
 
-## Pigeon IMU
+## Pigeon IMU/2
 The Pigeon IMU is a new gyro produced by CTRE which we are using this year.  We chose this gyro for increased sensitivity, but after testing found that at fast speeds, the gyro would 'drift' and lose accuracy.  Mid-season a new release of the Pigeon came out and had much tighter tolerances.  The Pigeon 2.0 is much more reliable and includes automatic calibration.
 
 ## Pneumatics
