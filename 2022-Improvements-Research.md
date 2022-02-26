@@ -1,7 +1,7 @@
 ## Swerve Drive
 During the 2021 offseason we wanted to try out running a swerve drive.  This was completely new to our team, and included using new motors, encoders, and programming techniques.  While previously running a classic tank drive with traction wheels we maintained pushing power but sacrificed mobility.  In 2019 we went will all Omni-wheels which gave us mobility at the cost of traction.  Looking into alternative drivetrains we decided on running swerve, which offered power, traction, and mobility.
 
-## Falcon 500
+## Falcon 500/Talon FX  
 
 ## Neo 550
 
@@ -14,6 +14,8 @@ When running a Swerve drive, it is crucial that the modules know their individua
 The Pigeon IMU is a new gyro produced by CTRE which we are using this year.  We chose this gyro for increased sensitivity, but after testing found that at fast speeds, the gyro would 'drift' and lose accuracy.  Mid-season a new release of the Pigeon came out and had much tighter tolerances.  The Pigeon 2.0 is much more reliable and includes automatic calibration.
 
 ## Pneumatics
+
+## super string  
 
 ## CNC Router
 This year we used a CNC Router to make custom prototype parts for our robot.  This increased our efficiency since we were able to design and cut out parts quickly.
